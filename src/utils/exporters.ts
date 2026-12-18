@@ -122,7 +122,7 @@ export function openPrintableHomework(ch: ChapterData) {
       ? `<h2>4. Copy-Ready AI Practice Prompt (${ch.reusablePrompt.title})</h2><div class="prompt">${ch.reusablePrompt.template}</div>`
       : ''
   }
-  <div class="footer">The Individual Improvement Flywheel · ${AUTHOR_PROFILE.name} (${AUTHOR_PROFILE.email}) · ${AUTHOR_PROFILE.profileUrl}</div>
+  <div class="footer">The Compounding Human · ${AUTHOR_PROFILE.name} (${AUTHOR_PROFILE.email}) · ${AUTHOR_PROFILE.profileUrl}</div>
 </body>
 </html>`;
   const w = window.open('', '_blank');
@@ -139,9 +139,9 @@ export function exportFullPlaybookMarkdown(state: FlywheelState) {
   const contrib = state.unitEcon.price - aiEff - state.unitEcon.supportCost;
 
   const md = [
-    `# My Individual Improvement Flywheel — Complete Personal OS Playbook`,
+    `# The Compounding Human — Complete Personal OS Playbook`,
     `**Generated:** ${new Date().toLocaleDateString()} · **Track:** ${state.persona}`,
-    `**Companion to:** *The Individual Improvement Flywheel* by ${AUTHOR_PROFILE.name} (${AUTHOR_PROFILE.email})`,
+    `**Companion to:** *The Compounding Human: Designing the Feedback Loops That Turn Experience into Mastery and Value* by ${AUTHOR_PROFILE.name} (${AUTHOR_PROFILE.email})`,
     ``,
     `---`,
     ``,

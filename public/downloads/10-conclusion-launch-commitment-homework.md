@@ -1,5 +1,5 @@
 # Conclusion Launch Kit: Signed Commitment, Week-1 Sprint & Partner Guide
-**Book:** *The Individual Improvement Flywheel* by Satya Gunampalli (Satya@G5infoTech.com)
+**Book:** *The Compounding Human* by Satya Gunampalli (Satya@G5infoTech.com)
 **Section:** Conclusion — The Commitment to Keep Evolving
 **Estimated Time:** 15 minutes today + 7-day launch
 **Core Habit Goal:** Cross the gap from finishing the book to completing your first scheduled 20-minute action within 48 hours.
@@ -47,4 +47,4 @@
 - **Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement. Advances in Experimental Social Psychology, 38, 69–119.** — Specifying exact day, time, and physical cue turns abstract commitment into executed action.
 
 ---
-*From The Individual Improvement Flywheel (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*
+*From The Compounding Human (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*

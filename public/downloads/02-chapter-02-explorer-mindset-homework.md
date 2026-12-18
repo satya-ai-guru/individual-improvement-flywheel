@@ -1,5 +1,5 @@
 # Chapter 2 Homework: 7-Day Exploration Sprint & Question Journal
-**Book:** *The Individual Improvement Flywheel* by Satya Gunampalli (Satya@G5infoTech.com)
+**Book:** *The Compounding Human* by Satya Gunampalli (Satya@G5infoTech.com)
 **Section:** Chapter 2 — Developing the Explorer Mindset
 **Estimated Time:** 20 min/day (or 2 focused sessions)
 **Core Habit Goal:** Replace passive scrolling with one evidence-checked investigation and cross-disciplinary analogy.
@@ -56,4 +56,4 @@ Investigate [question] so I can make a better decision about [decision]. First l
 - **March, J. G. (1991). Exploration and exploitation in organizational learning. Organization Science, 2(1), 71–87.** — Adaptive systems must continuously balance exploring new possibilities against exploiting existing strengths.
 
 ---
-*From The Individual Improvement Flywheel (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*
+*From The Compounding Human (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*

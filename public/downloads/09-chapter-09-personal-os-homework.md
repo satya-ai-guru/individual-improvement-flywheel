@@ -1,5 +1,5 @@
 # Chapter 9 Homework: Personal OS Blueprint & 7-Folder Starter Vault
-**Book:** *The Individual Improvement Flywheel* by Satya Gunampalli (Satya@G5infoTech.com)
+**Book:** *The Compounding Human* by Satya Gunampalli (Satya@G5infoTech.com)
 **Section:** Chapter 9 — Building Your Personal Operating System
 **Estimated Time:** 45-minute setup + 30 min/week
 **Core Habit Goal:** Unify your charter, workspace folders, balanced scorecard, and dated 12-week milestones into one calm home.
@@ -48,4 +48,4 @@
 - **Drucker, P. F. (1999). Managing oneself. Harvard Business Review, March–April 1999.** — Knowledge workers sustain decades of growth through feedback analysis—recording expected outcomes and comparing them against results.
 
 ---
-*From The Individual Improvement Flywheel (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*
+*From The Compounding Human (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*

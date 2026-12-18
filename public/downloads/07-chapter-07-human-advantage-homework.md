@@ -1,5 +1,5 @@
 # Chapter 7 Homework: 30-Day Human Advantage Practice
-**Book:** *The Individual Improvement Flywheel* by Satya Gunampalli (Satya@G5infoTech.com)
+**Book:** *The Compounding Human* by Satya Gunampalli (Satya@G5infoTech.com)
 **Section:** Chapter 7 — The Human Advantage
 **Estimated Time:** 4 weeks (embedded in existing meetings)
 **Core Habit Goal:** Upgrade one real relationship or team workflow through active paraphrasing, decision-first briefs, and enabling leadership.
@@ -56,4 +56,4 @@ Help me prepare for an upcoming high-stakes conversation. I will describe the an
 - **Woolley, A. W., Chabris, C. F., Pentland, A., Hashmi, N., & Malone, T. W. (2010). Evidence for a collective intelligence factor in the performance of human groups. Science, 330(6004), 686–688.** — Team performance correlated with social sensitivity and even speaking turn distribution more than peak individual scores.
 
 ---
-*From The Individual Improvement Flywheel (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*
+*From The Compounding Human (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*

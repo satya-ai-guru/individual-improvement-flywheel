@@ -1,5 +1,5 @@
-# Preface: The Individual Improvement Flywheel
-### Becoming a Self-Evolving Human Alongside AI
+# Preface: The Compounding Human
+### Designing the Feedback Loops That Turn Experience into Mastery and Value
 > *Start Here* · By Satya Gunampalli (Satya@G5infoTech.com)
 
 > "The most important project of your life is not the next product you ship or the next title you earn. It is the person you are continually becoming." — **Satya Gunampalli** (*Book One of the Self-Improving Systems Series*)

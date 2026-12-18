@@ -1,5 +1,5 @@
 # Chapter 4 Homework: 30-Day Reflection, Feedback & Reinvention Cycle
-**Book:** *The Individual Improvement Flywheel* by Satya Gunampalli (Satya@G5infoTech.com)
+**Book:** *The Compounding Human* by Satya Gunampalli (Satya@G5infoTech.com)
 **Section:** Chapter 4 — Reflection, Feedback, and the Art of Reinvention
 **Estimated Time:** 10 min daily / 30 min weekly
 **Core Habit Goal:** Close Part I by turning one real setback and one candid feedback conversation into a verified behavior change.
@@ -56,4 +56,4 @@ Act as a candid, respectful reflection partner. I will share an anonymized event
 - **Gollwitzer, P. M. (1999). Implementation intentions: Strong effects of simple plans. American Psychologist, 54(7), 493–503.** — Explicit "When situation X occurs, I will perform Y" plans substantially outperform vague goal intentions.
 
 ---
-*From The Individual Improvement Flywheel (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*
+*From The Compounding Human (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*

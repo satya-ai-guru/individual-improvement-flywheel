@@ -1,5 +1,6 @@
-# The Individual Improvement Flywheel — Interactive Book & 90-Day Personal OS
+# The Compounding Human — Interactive Book & 90-Day Personal OS
 
+*Designing the Feedback Loops That Turn Experience into Mastery and Value*  
 **Book One of the Self-Improving Systems Series**  
 By **Satya Gunampalli** (`Satya@G5infoTech.com`) · AI Transformation Leader & Founder, [G5InfoTech](https://www.g5infotech.com)
 
@@ -8,6 +9,7 @@ By **Satya Gunampalli** (`Satya@G5infoTech.com`) · AI Transformation Leader & F
 ## What Is Inside This Repository
 
 1. **Live Interactive Book Website (`src/` & `public/`)**
+   - **Print-Grade Hardcover Book Cover (`public/images/book-cover.jpg` & `book-cover-print.png`)** featuring *The Compounding Human* typography, interlocking compounding-loop artwork, and Satya Gunampalli’s author portrait.
    - **All 11 Rewritten Chapters** (Preface, Chapters 1–9, Conclusion) revised from dual-persona Book Editor + Digital Content Specialist reviews—verified peer-reviewed research, fresh progressive character arcs (Maya, Arjun, Daniel), zero cliché `"imagine"` openers, zero `"in the age of AI"` repetition, and crisp authority.
    - **11 Bespoke Editorial Illustrations (`public/images/`)** crafted in a cohesive archival gouache & printmaking palette.
    - **12 Custom Interactive SVG Diagrams & Cyclic Flows (`src/components/DiagramRenderer.tsx`)** replacing static and snake-reading tables (9-Stage Flywheel, 6-Step Feedback Loop, Maturity Staircase, 6-Rung Question Ladder, Research & Handoff Pipelines, 3-Shelf Knowledge & 5-Layer Context Stack, Agent Architecture, Cooperation/Feedback Networks, Stage-Gate Funnel, 90-Day Runway, and Autonomy Shift Curve).

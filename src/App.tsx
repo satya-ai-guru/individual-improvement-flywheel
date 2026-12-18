@@ -33,12 +33,12 @@ const AppShell: React.FC = () => {
 
   useEffect(() => {
     if (route.view === 'home') {
-      document.title = 'The Individual Improvement Flywheel — Interactive Book & Personal OS by Satya Gunampalli';
+      document.title = 'The Compounding Human — Interactive Book & Personal OS by Satya Gunampalli';
     } else if (route.view === 'os') {
-      document.title = 'My Personal OS — The Individual Improvement Flywheel';
+      document.title = 'My Personal OS — The Compounding Human';
     } else {
       const ch = CHAPTER_BY_SLUG[route.slug];
-      document.title = `${ch.label}: ${ch.title} — The Individual Improvement Flywheel`;
+      document.title = `${ch.label}: ${ch.title} — The Compounding Human`;
     }
   }, [route]);
 
@@ -85,7 +85,7 @@ const AppShell: React.FC = () => {
       )}
 
       <footer className="site-footer">
-        <strong>The Individual Improvement Flywheel</strong> · Book One of the Self-Improving Systems Series · Written by{' '}
+        <strong>The Compounding Human</strong> · Book One of the Self-Improving Systems Series · Written by{' '}
         <strong>{AUTHOR_PROFILE.name}</strong> (
         <a href={`mailto:${AUTHOR_PROFILE.email}`}>{AUTHOR_PROFILE.email}</a>) ·{' '}
         <a href={AUTHOR_PROFILE.profileUrl} target="_blank" rel="noreferrer">

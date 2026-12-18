@@ -1,5 +1,5 @@
 # Chapter 6 Homework: 30-Day Single-Agent Pilot & Safety Pre-Flight
-**Book:** *The Individual Improvement Flywheel* by Satya Gunampalli (Satya@G5infoTech.com)
+**Book:** *The Compounding Human* by Satya Gunampalli (Satya@G5infoTech.com)
 **Section:** Chapter 6 — Building and Managing Your Personal Workforce of AI Agents
 **Estimated Time:** 4 weeks (1 bounded workflow)
 **Core Habit Goal:** Deploy ONE dependable, draft-only AI workflow backed by a contract, evaluation set, and honest ROI log.
@@ -62,4 +62,4 @@ HANDOFF REPORT: End with (1) Completed, (2) Verified, (3) Unresolved Questions.
 - **OWASP Foundation. LLM Prompt Injection Prevention Cheat Sheet.** — Recommended layered system-level defenses—least privilege, input separation, and human approval for consequential actions—over prompt wording alone.
 
 ---
-*From The Individual Improvement Flywheel (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*
+*From The Compounding Human (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*

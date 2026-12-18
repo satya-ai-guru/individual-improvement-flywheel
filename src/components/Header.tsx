@@ -36,10 +36,10 @@ export const Header: React.FC<Props> = ({
           )}
           <button type="button" className="brand-btn" onClick={onGoHome} id="brand-home-btn">
             <span className="brand-monogram" aria-hidden="true">
-              IF
+              CH
             </span>
             <span className="brand-meta">
-              <span className="brand-title">The Individual Improvement Flywheel</span>
+              <span className="brand-title">The Compounding Human</span>
               <span className="brand-sub">Interactive Book &amp; 90-Day Personal OS</span>
             </span>
           </button>

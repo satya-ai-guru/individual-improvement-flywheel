@@ -1,5 +1,5 @@
 # Chapter 1 Homework: Your First 7-Day Improvement Loop
-**Book:** *The Individual Improvement Flywheel* by Satya Gunampalli (Satya@G5infoTech.com)
+**Book:** *The Compounding Human* by Satya Gunampalli (Satya@G5infoTech.com)
 **Section:** Chapter 1 — Becoming a Self-Improving Human
 **Estimated Time:** 15 min/day for 7 days
 **Core Habit Goal:** Close one complete Intent → Action → Evidence → Adjustment loop in a single real domain.
@@ -56,4 +56,4 @@ Act as a constructive learning partner balancing three perspectives: Coach, Crit
 - **Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, 55(1), 68–78.** — Intrinsic motivation endures when people experience autonomy, genuine competence growth, and meaningful relatedness.
 
 ---
-*From The Individual Improvement Flywheel (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*
+*From The Compounding Human (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*

@@ -1138,7 +1138,7 @@ export const InteractiveLabs: React.FC<Props> = ({ labId }) => {
 
         <div className="certificate-card">
           <div className="kicker" style={{ marginBottom: 6 }}>
-            Personal Commitment Certificate · The Individual Improvement Flywheel
+            Personal Commitment Certificate · The Compounding Human
           </div>
           <p style={{ fontFamily: 'var(--font-serif)', fontSize: 17.5, lineHeight: 1.55, margin: '0 0 14px', color: 'var(--navy-deep)' }}>
             I commit to becoming someone who continues to explore, learn, reflect, experiment, and create with integrity. I will direct AI without surrendering my judgment, protect the relationships and rest that matter most, and restart cleanly whenever life interrupts.

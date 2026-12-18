@@ -1,5 +1,5 @@
 # Chapter 8 Homework: 30-Day Scientific Value-Discovery Challenge
-**Book:** *The Individual Improvement Flywheel* by Satya Gunampalli (Satya@G5infoTech.com)
+**Book:** *The Compounding Human* by Satya Gunampalli (Satya@G5infoTech.com)
 **Section:** Chapter 8 — The Founder Mindset
 **Estimated Time:** 4 weeks (narrow problem focus)
 **Core Habit Goal:** Validate a real problem with consenting humans, test a minimum useful solution, and run honest sustainability math.
@@ -56,4 +56,4 @@ Act as a skeptical, evidence-driven venture reviewer. I will share my problem hy
 - **Andreessen, M. (2007). The only thing that matters. Stanford University EE204 Archive.** — Articulated product-market fit as the decisive alignment between a focused offering and an underserved, receptive market.
 
 ---
-*From The Individual Improvement Flywheel (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*
+*From The Compounding Human (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*

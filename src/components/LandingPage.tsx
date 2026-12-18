@@ -19,10 +19,10 @@ export const LandingPage: React.FC<Props> = ({ onNavigateChapter, onOpenOS }) =>
       <section className="hero-editorial">
         <div>
           <p className="kicker">Book One · Self-Improving Systems Series</p>
-          <h1 className="hero-title">The Individual Improvement Flywheel</h1>
-          <p className="hero-subtitle">Becoming a Self-Evolving Human Alongside AI</p>
+          <h1 className="hero-title">The Compounding Human</h1>
+          <p className="hero-subtitle">Designing the Feedback Loops That Turn Experience into Mastery and Value</p>
           <p className="hero-lead">
-            An interactive book, evidence-backed skill studio, and 90-day Personal Operating System. Explore all 11 rewritten chapters, interactive system flows, live skill labs, and downloadable habit assignments—built to compound your judgment without surrendering your humanity.
+            An interactive book, evidence-backed skill studio, and 90-day Personal Operating System built around the Individual Improvement Flywheel. Explore all 11 rewritten chapters, interactive system flows, live skill labs, and downloadable habit assignments—crafted to compound your judgment without surrendering your humanity.
           </p>
           <div className="hero-cta-row">
             <button type="button" className="btn btn-primary" onClick={() => onNavigateChapter('preface')} id="cta-start-reading">
@@ -44,13 +44,17 @@ export const LandingPage: React.FC<Props> = ({ onNavigateChapter, onOpenOS }) =>
           </div>
         </div>
 
-        <figure className="hero-artwork-frame" style={{ margin: 0 }}>
+        <figure className="hero-cover-showcase" style={{ margin: 0 }}>
           <img
-            src="./images/hero-flywheel.jpg"
-            alt="Editorial illustration of a nine-stage kinetic flywheel lifting a human silhouette along an ascending path"
+            src="./images/book-cover.jpg"
+            alt="Hardcover book cover for The Compounding Human: Designing the Feedback Loops That Turn Experience into Mastery and Value by Satya Gunampalli"
+            className="hero-book-cover-img"
           />
-          <figcaption className="artwork-caption">
-            Explore · Observe · Reflect · Learn · Experiment · Build · Validate · Adapt · Share
+          <figcaption className="artwork-caption" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 12, flexWrap: 'wrap', marginTop: 12 }}>
+            <span>Hardcover Edition · Book One</span>
+            <a href="./images/book-cover-print.png" download="The-Compounding-Human-Book-Cover.png" style={{ fontStyle: 'normal', fontWeight: 600, fontSize: 12.5 }}>
+              Download Print Cover (PNG)
+            </a>
           </figcaption>
         </figure>
       </section>

@@ -1,5 +1,5 @@
 # Preface Starter Pack: Your Day-0 Reader Charter
-**Book:** *The Individual Improvement Flywheel* by Satya Gunampalli (Satya@G5infoTech.com)
+**Book:** *The Compounding Human* by Satya Gunampalli (Satya@G5infoTech.com)
 **Section:** Preface — The Individual Improvement Flywheel
 **Estimated Time:** 15 minutes
 **Core Habit Goal:** Shift from passive reading to active experimentation before Chapter 1.
@@ -46,4 +46,4 @@
 - **Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314.** — Lasting behavioral change relies far more on repeatable context cues and system design than on willpower bursts.
 
 ---
-*From The Individual Improvement Flywheel (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*
+*From The Compounding Human (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*

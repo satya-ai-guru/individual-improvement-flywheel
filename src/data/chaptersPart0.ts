@@ -7,8 +7,8 @@ export const chaptersPart0: ChapterData[] = [
     label: 'Preface',
     partId: 'preface',
     partTitle: 'Start Here',
-    title: 'The Individual Improvement Flywheel',
-    subtitle: 'Becoming a Self-Evolving Human Alongside AI',
+    title: 'The Compounding Human',
+    subtitle: 'Designing the Feedback Loops That Turn Experience into Mastery and Value',
     epigraph: {
       text: 'The most important project of your life is not the next product you ship or the next title you earn. It is the person you are continually becoming.',
       attribution: 'Satya Gunampalli',

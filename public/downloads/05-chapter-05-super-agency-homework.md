@@ -1,5 +1,5 @@
 # Chapter 5 Homework: 30-Day Super Agency Project Challenge
-**Book:** *The Individual Improvement Flywheel* by Satya Gunampalli (Satya@G5infoTech.com)
+**Book:** *The Compounding Human* by Satya Gunampalli (Satya@G5infoTech.com)
 **Section:** Chapter 5 — Developing Super Agency
 **Estimated Time:** 4 weeks (2–3 hrs/week)
 **Core Habit Goal:** Move one scoped, meaningful idea from Outcome Spec to a real, reviewed artifact—or an evidence-backed stop decision.
@@ -61,4 +61,4 @@ PROJECT HANDOFF — [Project Name] | Date: [YYYY-MM-DD]
 - **Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology, 38, 69–119.** — Across 94 independent studies, implementation intentions produced a medium-to-large positive effect (d = 0.65) on goal completion.
 
 ---
-*From The Individual Improvement Flywheel (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*
+*From The Compounding Human (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*

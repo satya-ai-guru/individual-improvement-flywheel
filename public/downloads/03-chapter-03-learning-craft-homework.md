@@ -1,5 +1,5 @@
 # Chapter 3 Homework: Single-Skill Baseline & 4-Check Mastery Plan
-**Book:** *The Individual Improvement Flywheel* by Satya Gunampalli (Satya@G5infoTech.com)
+**Book:** *The Compounding Human* by Satya Gunampalli (Satya@G5infoTech.com)
 **Section:** Chapter 3 — Learning How to Learn When Answers Are Instant
 **Estimated Time:** 30 min setup + 3 short sessions/week
 **Core Habit Goal:** Build one durable capability through baseline testing, active recall, and an unassisted transfer test.
@@ -57,4 +57,4 @@ Act as my tutor for [capability] in Learning Mode. First ask my current level an
 - **Ericsson, K. A., Krampe, R. T., & Tesch-Römer, C. (1993). The role of deliberate practice in the acquisition of expert performance. Psychological Review, 100(3), 363–406.** — Structured practice targeting specific weaknesses with corrective feedback—not raw hours—drives skill progression.
 
 ---
-*From The Individual Improvement Flywheel (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*
+*From The Compounding Human (Book One of the Self-Improving Systems Series) · Satya Gunampalli · Satya@G5infoTech.com · https://satya-ai-guru.github.io/profile/*
